@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">AMEX Label Manager</string>
+    <string name="company_default">AMEX Engineering</string>
+    <string name="company_email_default">info@amex-engineering.com</string>
+    <string name="nav_home">Accueil</string>
+    <string name="nav_create">Créer</string>
+    <string name="nav_equipment">Équipements</string>
+    <string name="nav_templates">Modèles</string>
+    <string name="nav_history">Historique</string>
+    <string name="nav_settings">Paramètres</string>
+    <string name="offline_badge">100 % hors-ligne</string>
+    <string name="calibration_label">Étalonnage</string>
+    <string name="qualification_label">Qualification</string>
+    <string name="cd_amex_logo">Logo AMEX Engineering</string>
+    <string name="cd_hero_banner">Laboratoire de métrologie AMEX Engineering</string>
+    <string name="print_size_notice">Paramétrez l’impression sur « 100 % — Taille réelle » (désactivez « Ajuster à la page »).</string>
+</resources>

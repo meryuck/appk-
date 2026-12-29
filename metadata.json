@@ -1,0 +1,6 @@
+{
+  "name": "AMEX Label Manager",
+  "description": "Gestionnaire hors-ligne d'étiquettes d'étalonnage et de qualification pour AMEX Engineering (éditeur visuel, planches A4, PDF, impression, import Excel/CSV).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
